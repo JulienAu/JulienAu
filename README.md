@@ -15,3 +15,5 @@ I build AI systems that hold up in production, and I do research on what makes t
 PhD in AI (Sorbonne / EURECOM). My thesis introduced USAD ([KDD 2020](https://dl.acm.org/doi/10.1145/3394486.3403392)), an unsupervised anomaly detection method for multivariate time series. Before that, a decade of deep learning research and engineering at Orange.
 
 [Google Scholar](https://scholar.google.com/citations?user=vhYj6bEAAAAJ) | [LinkedIn](https://www.linkedin.com/in/audibertjulien/)
+
+<!-- profile -->
